@@ -1,0 +1,55 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>𝙏𝙃𝙀 𝘿𝘼𝙉𝙄 𝙊𝙁𝙄𝘾𝙄𝘼𝙇</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { margin: 0; background: #020617; font-family: 'Poppins', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; overflow: hidden; }
+        #particles-js { position: fixed; width: 100%; height: 100%; z-index: -1; }
+        .card { background: rgba(30, 41, 59, 0.8); backdrop-filter: blur(10px); width: 90%; max-width: 400px; padding: 2rem; border-radius: 30px; text-align: center; border: 1px solid #38bdf8; }
+        .img { width: 140px; height: 140px; border-radius: 50%; border: 4px solid #38bdf8; margin-bottom: 1rem; }
+        
+        /* Nuevo estilo para el aviso */
+        .like-box { color: #facc15; font-size: 0.9rem; margin-bottom: 15px; font-weight: bold; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+        
+        .btn { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 15px; margin: 10px 0; border-radius: 15px; text-decoration: none; color: white; font-weight: 600; cursor: pointer; }
+        .web { background: #38bdf8; color: #000; } 
+        .yt { background: #ef4444; color: white; } 
+        .wa { background: #22c55e; color: white; }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="card">
+        <img src="https://i.postimg.cc/bwL39jkH/file-00000000f50c720cb637475a4428f65e.png" class="img">
+        <h1>𝙏𝙃𝙀 𝘿𝘼𝙉𝙄 𝙊𝙁𝙄𝘾𝙄𝘼𝙇</h1>
+        
+        <!-- Aviso de Like -->
+        <div class="like-box">
+            <i class="fa-solid fa-heart"></i> ¡No olvides dejar tu LIKE en el nuevo video!
+        </div>
+        
+        <a id="btnWeb" href="https://kikdaniel351-pixel.github.io/archivosffmax/" class="btn web" target="_blank"><i class="fa-solid fa-globe"></i> Visitar Web</a>
+        <a id="btnYt" href="https://youtube.com/@thedanioficial1?si=3k0RN_ofyuJbak4c" class="btn yt" target="_blank"><i class="fa-brands fa-youtube"></i> YouTube</a>
+        <a id="btnWa" href="https://whatsapp.com/channel/0029Vb7yuH3EQIag0NpTa33t" class="btn wa" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", { "particles": { "number": { "value": 50 }, "color": { "value": "#38bdf8" }, "shape": { "type": "none" }, "opacity": { "value": 0 }, "line_linked": { "enable": true, "distance": 200, "color": "#38bdf8", "opacity": 0.5, "width": 1.5 }, "move": { "enable": true, "speed": 1 } } });
+        
+        window.addEventListener('load', () => {
+            const w = localStorage.getItem('webLink');
+            const y = localStorage.getItem('ytLink');
+            const wa = localStorage.getItem('waLink');
+            
+            if(w) document.getElementById('btnWeb').href = w;
+            if(y) document.getElementById('btnYt').href = y;
+            if(wa) document.getElementById('btnWa').href = wa;
+        });
+    </script>
+</body>
+</html>
